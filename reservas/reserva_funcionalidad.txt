@@ -1,0 +1,28 @@
+Funcionalidad: Gestión de reservas
+
+Modelo:
+- Entidades: Usuario, Cancha, Reserva
+- Reglas de negocio:
+  1. Un usuario no puede tener más de 3 reservas activas en el mes.
+  2. Un usuario solo puede tener una reserva de máximo dos horas al día.
+  3. Una cancha no puede tener más de 12 reservas en el día (si todas son de 1 hora).
+
+Vista (JSON):
+- DTO ReservaCreacion:
+    horaInicio
+    horaFinal
+    fecha
+    idUsuario
+    numeroCancha
+- DTO ReservaRespuesta:
+    estadoReserva (aprobado, denegado)
+    numeroCancha
+    horaInicio
+    horaFinal
+    idUsuario
+
+Controlador:
+- Crear reserva
+- Eliminar reserva
+- Actualizar reserva
+- Listar reservas
