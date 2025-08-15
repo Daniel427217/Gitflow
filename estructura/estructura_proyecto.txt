@@ -1,0 +1,11 @@
+Proyecto API Canchas — Estructura inicial del desarrollo
+
+Capas principales:
+1. Modelo → Encargado de la persistencia de datos y lógica de negocio.
+2. Vista → Responsable de la representación de la información en formato JSON.
+3. Controlador → Orquestador de las peticiones HTTP.
+
+Estado actual:
+- Carpetas de Modelo, Vista y Controlador creadas.
+- Configuración base del proyecto lista.
+- Listo para comenzar a desarrollar funcionalidades.
