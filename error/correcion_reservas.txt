@@ -1,0 +1,11 @@
+Título: Corrección de cálculo de fecha en reservas
+Versión afectada: 0.0.0.1
+Descripción del problema:
+Se detectó que las reservas creadas después de las 11:00 se asignaban incorrectamente al día siguiente.
+
+Acción realizada:
+- Ajuste en la lógica de validación de fecha para tomar correctamente la fecha actual en reservas nocturnas.
+- Pruebas unitarias para validar comportamiento con diferentes zonas horarias.
+
+Impacto:
+Evita que los usuarios reserven en un día incorrecto debido a errores de horario.
